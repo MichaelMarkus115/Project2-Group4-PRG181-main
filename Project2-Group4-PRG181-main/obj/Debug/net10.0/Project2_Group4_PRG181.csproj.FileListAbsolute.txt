@@ -12,3 +12,4 @@ C:\Users\danie\Downloads\Project2-Group4-PRG181-main\Project2-Group4-PRG181-main
 C:\Users\danie\Downloads\Project2-Group4-PRG181-main\Project2-Group4-PRG181-main\obj\Debug\net10.0\Project2_Group4_PRG181.pdb
 C:\Users\danie\Downloads\Project2-Group4-PRG181-main\Project2-Group4-PRG181-main\obj\Debug\net10.0\Project2_Group4_PRG181.genruntimeconfig.cache
 C:\Users\danie\Downloads\Project2-Group4-PRG181-main\Project2-Group4-PRG181-main\obj\Debug\net10.0\ref\Project2_Group4_PRG181.dll
+C:\Users\danie\Downloads\Project2-Group4-PRG181-main\Project2-Group4-PRG181-main\obj\Debug\net10.0\Project2_Group4_PRG181.sourcelink.json
